@@ -1,0 +1,20 @@
+{
+  "name": "@bot-gateway/channel-sim",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Canal 'sim': adaptador firmado (HMAC v1) para el simulador. Mismo contrato que un canal real.",
+  "license": "Apache-2.0",
+  "author": "danielyatacoblas",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielyatacoblas/bot-gateway",
+    "directory": "packages/channel-sim/package.json"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@bot-gateway/core": "workspace:*"
+  }
+}
