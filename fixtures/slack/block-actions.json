@@ -1,0 +1,34 @@
+{
+  "type": "block_actions",
+  "user": { "id": "U000", "username": "usuario", "team_id": "T000" },
+  "api_app_id": "A000",
+  "token": "token-de-verificacion-obsoleto",
+  "container": {
+    "type": "message",
+    "message_ts": "1800000001.000100",
+    "thread_ts": "1800000000.000100",
+    "channel_id": "C000",
+    "is_ephemeral": false
+  },
+  "trigger_id": "000.000.000",
+  "team": { "id": "T000", "domain": "ejemplo" },
+  "channel": { "id": "C000", "name": "soporte" },
+  "message": {
+    "type": "message",
+    "bot_id": "B000",
+    "text": "¿Algo más?",
+    "ts": "1800000001.000100",
+    "thread_ts": "1800000000.000100"
+  },
+  "response_url": "https://hooks.slack.com/actions/T000/000/sintetico",
+  "actions": [
+    {
+      "action_id": "opcion_0",
+      "block_id": "b0",
+      "text": { "type": "plain_text", "text": "Sí", "emoji": true },
+      "value": "s",
+      "type": "button",
+      "action_ts": "1800000090.000500"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@bot-gateway/channel-slack",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Slack Events API y Socket Mode: firma v0, reintentos y envío.",
+  "license": "Apache-2.0",
+  "author": "danielyatacoblas",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielyatacoblas/bot-gateway",
+    "directory": "packages/channel-slack/package.json"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@bot-gateway/core": "workspace:*"
+  }
+}
