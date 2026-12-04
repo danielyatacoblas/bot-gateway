@@ -1,0 +1,17 @@
+{
+  "source": "synthetic",
+  "channel": "web",
+  "id": "ejemplo",
+  "note": "Conversación sintética hecha a mano para la UI y las pruebas. No es salida de un modelo.",
+  "turns": [
+    { "role": "user", "text": "Hola, me llamo Lucía." },
+    { "role": "assistant", "text": "Mucho gusto, Lucía. ¿En qué te ayudo?" },
+    { "role": "user", "text": "¿Atienden los sábados?" },
+    {
+      "role": "assistant",
+      "text": "Sí, los sábados de 9:00 a 13:00. ¿Quieres que te reserve una hora?"
+    },
+    { "role": "user", "text": "¿Cómo me llamo?" },
+    { "role": "assistant", "text": "Te llamas Lucía." }
+  ]
+}
