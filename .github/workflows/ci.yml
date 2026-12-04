@@ -1,11 +1,11 @@
-# CI solo con mocks: ninguna llamada a LLM pagos ni a plataformas de mensajería.
-# Los canales usan payloads sintéticos y `fetch` falso; el agente, el doble determinista.
-# Corre en cada push a main/develop/staging y en cada PR.
-# TODO antes de publicar: fijar cada acción por SHA (supply chain) y añadir escaneo de secretos (gitleaks).
+# CI with mocks only: no calls to paid LLMs or messaging platforms.
+# Channels use synthetic payloads and a fake `fetch`; the agent is the deterministic double.
+# Runs on every push to main, staging and develop, and on every pull request.
+# Pending: pin each action by SHA (supply chain) and add secret scanning.
 name: ci
 on:
   push:
-    branches: [main]
+    branches: [main, staging, develop]
   pull_request:
 
 permissions:
