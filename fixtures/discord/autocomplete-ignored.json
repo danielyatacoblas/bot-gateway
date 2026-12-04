@@ -1,0 +1,18 @@
+{
+  "id": "1300000000000000005",
+  "application_id": "100000000000000001",
+  "type": 4,
+  "token": "tok_autocompletar.prueba",
+  "version": 1,
+  "guild_id": "200000000000000001",
+  "channel_id": "300000000000000002",
+  "member": { "user": { "id": "500000000000000002", "username": "ana_prueba" }, "roles": [] },
+  "locale": "es-ES",
+  "context": 0,
+  "data": {
+    "id": "400000000000000001",
+    "name": "preguntar",
+    "type": 1,
+    "options": [{ "name": "texto", "type": 3, "value": "hor", "focused": true }]
+  }
+}
