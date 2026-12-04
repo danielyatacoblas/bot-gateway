@@ -1,0 +1,46 @@
+{
+  "update_id": 800000003,
+  "message": {
+    "message_id": 43,
+    "from": {
+      "id": 100000001,
+      "is_bot": false,
+      "first_name": "Ana",
+      "last_name": "Prueba",
+      "username": "ana_prueba",
+      "language_code": "es"
+    },
+    "chat": {
+      "id": 100000001,
+      "first_name": "Ana",
+      "last_name": "Prueba",
+      "username": "ana_prueba",
+      "type": "private"
+    },
+    "date": 1764000020,
+    "photo": [
+      {
+        "file_id": "AgACAgEAAxkBAAMrFakePhotoSmall",
+        "file_unique_id": "AQADfake0001",
+        "file_size": 1210,
+        "width": 90,
+        "height": 68
+      },
+      {
+        "file_id": "AgACAgEAAxkBAAMrFakePhotoMedium",
+        "file_unique_id": "AQADfake0002",
+        "file_size": 15400,
+        "width": 320,
+        "height": 240
+      },
+      {
+        "file_id": "AgACAgEAAxkBAAMrFakePhotoLarge",
+        "file_unique_id": "AQADfake0003",
+        "file_size": 98700,
+        "width": 1280,
+        "height": 960
+      }
+    ],
+    "caption": "Así quedó el pedido"
+  }
+}

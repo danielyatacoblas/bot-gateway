@@ -1,0 +1,40 @@
+{
+  "update_id": 800000002,
+  "callback_query": {
+    "id": "4382000000000000001",
+    "from": {
+      "id": 100000001,
+      "is_bot": false,
+      "first_name": "Ana",
+      "last_name": "Prueba",
+      "username": "ana_prueba",
+      "language_code": "es"
+    },
+    "message": {
+      "message_id": 42,
+      "from": {
+        "id": 900000001,
+        "is_bot": true,
+        "first_name": "Demo Gateway",
+        "username": "demo_gateway_bot"
+      },
+      "chat": {
+        "id": 100000001,
+        "first_name": "Ana",
+        "last_name": "Prueba",
+        "username": "ana_prueba",
+        "type": "private"
+      },
+      "date": 1764000010,
+      "text": "¿Qué te interesa?",
+      "reply_markup": {
+        "inline_keyboard": [
+          [{ "text": "Reservar", "callback_data": "reservar" }],
+          [{ "text": "Ver precios", "callback_data": "precios" }]
+        ]
+      }
+    },
+    "chat_instance": "-5000000000000000001",
+    "data": "precios"
+  }
+}
