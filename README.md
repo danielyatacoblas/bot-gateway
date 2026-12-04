@@ -405,6 +405,14 @@ gitGraph
    merge develop
    checkout main
    merge staging tag: "v0.1.0"
+   branch hotfix/ci-branches
+   commit id: "CI on staging and develop"
+   checkout main
+   merge hotfix/ci-branches
+   checkout staging
+   merge hotfix/ci-branches
+   checkout develop
+   merge hotfix/ci-branches
 ```
 
 ### How to contribute
