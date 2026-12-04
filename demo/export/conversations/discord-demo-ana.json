@@ -1,0 +1,385 @@
+{
+  "id": "discord-demo-ana",
+  "channel": "discord",
+  "title": "Discord interacciones (Ed25519, acuse diferido)",
+  "source": "synthetic",
+  "note": "Payloads entrantes sintéticos con la forma de cada plataforma, firmados con claves de prueba. Llamadas salientes grabadas con un fetch falso: no se envió nada a ninguna plataforma.",
+  "capabilities": {
+    "maxButtons": 5,
+    "image": true,
+    "audio": false,
+    "location": false,
+    "maxTextLength": 2000
+  },
+  "mode_after": "human",
+  "turns": [
+    {
+      "role": "user",
+      "text": "hola",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-signature-ed25519": "[firma válida, redactada]",
+          "x-signature-timestamp": "1796367238"
+        },
+        "body": {
+          "id": "200000000000000001",
+          "application_id": "100000000000000001",
+          "type": 2,
+          "token": "tok_200000000000000001.prueba",
+          "version": 1,
+          "locale": "es-ES",
+          "guild_id": "200000000000000001",
+          "channel_id": "400000000000000001",
+          "member": {
+            "user": {
+              "id": "300000000000000001",
+              "username": "usuario0001",
+              "bot": false
+            },
+            "roles": [],
+            "nick": null
+          },
+          "context": 0,
+          "data": {
+            "id": "400000000000000001",
+            "name": "preguntar",
+            "type": 1,
+            "options": [
+              {
+                "name": "texto",
+                "type": 3,
+                "value": "hola"
+              }
+            ]
+          }
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "type": 5
+          }
+        }
+      },
+      "normalized": {
+        "id": "200000000000000001",
+        "channel": "discord",
+        "contact_id": "discord:300000000000000001",
+        "conversation_id": "discord:400000000000000001:300000000000000001",
+        "received_at": "2026-12-04T06:53:58.483Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "hola"
+          }
+        ],
+        "reply_context": "[contexto de respuesta]"
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "(turno 1) Recibí: hola",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "(turno 1) Recibí: hola"
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "(turno 1) Recibí: hola"
+        }
+      ],
+      "outbound": [
+        {
+          "method": "PATCH",
+          "url": "https://discord.com/api/v10/webhooks/100000000000000001/<INTERACTION_TOKEN>/messages/@original",
+          "body": {
+            "content": "(turno 1) Recibí: hola",
+            "allowed_mentions": {
+              "parse": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "me llamo Ana",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-signature-ed25519": "[firma válida, redactada]",
+          "x-signature-timestamp": "1796367238"
+        },
+        "body": {
+          "id": "200000000000000002",
+          "application_id": "100000000000000001",
+          "type": 2,
+          "token": "tok_200000000000000002.prueba",
+          "version": 1,
+          "locale": "es-ES",
+          "guild_id": "200000000000000001",
+          "channel_id": "400000000000000001",
+          "member": {
+            "user": {
+              "id": "300000000000000001",
+              "username": "usuario0001",
+              "bot": false
+            },
+            "roles": [],
+            "nick": null
+          },
+          "context": 0,
+          "data": {
+            "id": "400000000000000001",
+            "name": "preguntar",
+            "type": 1,
+            "options": [
+              {
+                "name": "texto",
+                "type": 3,
+                "value": "me llamo Ana"
+              }
+            ]
+          }
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "type": 5
+          }
+        }
+      },
+      "normalized": {
+        "id": "200000000000000002",
+        "channel": "discord",
+        "contact_id": "discord:300000000000000001",
+        "conversation_id": "discord:400000000000000001:300000000000000001",
+        "received_at": "2026-12-04T06:53:58.485Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "me llamo Ana"
+          }
+        ],
+        "reply_context": "[contexto de respuesta]"
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Mucho gusto, Ana. Lo recordaré.",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Mucho gusto, Ana. Lo recordaré."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Mucho gusto, Ana. Lo recordaré."
+        }
+      ],
+      "outbound": [
+        {
+          "method": "PATCH",
+          "url": "https://discord.com/api/v10/webhooks/100000000000000001/<INTERACTION_TOKEN>/messages/@original",
+          "body": {
+            "content": "Mucho gusto, Ana. Lo recordaré.",
+            "allowed_mentions": {
+              "parse": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "¿cómo me llamo?",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-signature-ed25519": "[firma válida, redactada]",
+          "x-signature-timestamp": "1796367238"
+        },
+        "body": {
+          "id": "200000000000000003",
+          "application_id": "100000000000000001",
+          "type": 2,
+          "token": "tok_200000000000000003.prueba",
+          "version": 1,
+          "locale": "es-ES",
+          "guild_id": "200000000000000001",
+          "channel_id": "400000000000000001",
+          "member": {
+            "user": {
+              "id": "300000000000000001",
+              "username": "usuario0001",
+              "bot": false
+            },
+            "roles": [],
+            "nick": null
+          },
+          "context": 0,
+          "data": {
+            "id": "400000000000000001",
+            "name": "preguntar",
+            "type": 1,
+            "options": [
+              {
+                "name": "texto",
+                "type": 3,
+                "value": "¿cómo me llamo?"
+              }
+            ]
+          }
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "type": 5
+          }
+        }
+      },
+      "normalized": {
+        "id": "200000000000000003",
+        "channel": "discord",
+        "contact_id": "discord:300000000000000001",
+        "conversation_id": "discord:400000000000000001:300000000000000001",
+        "received_at": "2026-12-04T06:53:58.487Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "¿cómo me llamo?"
+          }
+        ],
+        "reply_context": "[contexto de respuesta]"
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Te llamas Ana.",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Te llamas Ana."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Te llamas Ana."
+        }
+      ],
+      "outbound": [
+        {
+          "method": "PATCH",
+          "url": "https://discord.com/api/v10/webhooks/100000000000000001/<INTERACTION_TOKEN>/messages/@original",
+          "body": {
+            "content": "Te llamas Ana.",
+            "allowed_mentions": {
+              "parse": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "quiero hablar con una persona",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-signature-ed25519": "[firma válida, redactada]",
+          "x-signature-timestamp": "1796367238"
+        },
+        "body": {
+          "id": "200000000000000004",
+          "application_id": "100000000000000001",
+          "type": 2,
+          "token": "tok_200000000000000004.prueba",
+          "version": 1,
+          "locale": "es-ES",
+          "guild_id": "200000000000000001",
+          "channel_id": "400000000000000001",
+          "member": {
+            "user": {
+              "id": "300000000000000001",
+              "username": "usuario0001",
+              "bot": false
+            },
+            "roles": [],
+            "nick": null
+          },
+          "context": 0,
+          "data": {
+            "id": "400000000000000001",
+            "name": "preguntar",
+            "type": 1,
+            "options": [
+              {
+                "name": "texto",
+                "type": 3,
+                "value": "quiero hablar con una persona"
+              }
+            ]
+          }
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "type": 5
+          }
+        }
+      },
+      "normalized": {
+        "id": "200000000000000004",
+        "channel": "discord",
+        "contact_id": "discord:300000000000000001",
+        "conversation_id": "discord:400000000000000001:300000000000000001",
+        "received_at": "2026-12-04T06:53:58.488Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "quiero hablar con una persona"
+          }
+        ],
+        "reply_context": "[contexto de respuesta]"
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Te paso con una persona del equipo. Te responderá por este mismo chat.",
+      "generated_by": "system:handoff",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+        }
+      ],
+      "outbound": [
+        {
+          "method": "PATCH",
+          "url": "https://discord.com/api/v10/webhooks/100000000000000001/<INTERACTION_TOKEN>/messages/@original",
+          "body": {
+            "content": "Te paso con una persona del equipo. Te responderá por este mismo chat.",
+            "allowed_mentions": {
+              "parse": []
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

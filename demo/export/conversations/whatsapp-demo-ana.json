@@ -1,0 +1,433 @@
+{
+  "id": "whatsapp-demo-ana",
+  "channel": "whatsapp",
+  "title": "WhatsApp Cloud API (X-Hub-Signature-256)",
+  "source": "synthetic",
+  "note": "Payloads entrantes sintéticos con la forma de cada plataforma, firmados con claves de prueba. Llamadas salientes grabadas con un fetch falso: no se envió nada a ninguna plataforma.",
+  "capabilities": {
+    "maxButtons": 3,
+    "image": true,
+    "audio": true,
+    "location": true,
+    "maxTextLength": 4096
+  },
+  "mode_after": "human",
+  "turns": [
+    {
+      "role": "user",
+      "text": "hola",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-hub-signature-256": "[firma válida, redactada]"
+        },
+        "body": {
+          "object": "whatsapp_business_account",
+          "entry": [
+            {
+              "id": "200000000000002",
+              "changes": [
+                {
+                  "field": "messages",
+                  "value": {
+                    "messaging_product": "whatsapp",
+                    "metadata": {
+                      "display_phone_number": "51900000000",
+                      "phone_number_id": "100000000000001"
+                    },
+                    "contacts": [
+                      {
+                        "profile": {
+                          "name": "Usuario de prueba"
+                        },
+                        "wa_id": "51900000001"
+                      }
+                    ],
+                    "messages": [
+                      {
+                        "from": "51900000001",
+                        "id": "wamid.DEMO1",
+                        "timestamp": "1796367238",
+                        "type": "text",
+                        "text": {
+                          "body": "hola"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "wamid.DEMO1",
+        "channel": "whatsapp",
+        "contact_id": "whatsapp:51900000001",
+        "conversation_id": "whatsapp:51900000001",
+        "received_at": "2026-12-04T06:53:58.000Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "hola"
+          }
+        ],
+        "reply_context": "[contexto de respuesta]"
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "(turno 1) Recibí: hola",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "(turno 1) Recibí: hola"
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "(turno 1) Recibí: hola"
+        }
+      ],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://graph.facebook.com/v23.0/100000000000001/messages",
+          "body": {
+            "messaging_product": "whatsapp",
+            "recipient_type": "individual",
+            "to": "51900000001",
+            "type": "text",
+            "text": {
+              "preview_url": false,
+              "body": "(turno 1) Recibí: hola"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "me llamo Ana",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-hub-signature-256": "[firma válida, redactada]"
+        },
+        "body": {
+          "object": "whatsapp_business_account",
+          "entry": [
+            {
+              "id": "200000000000002",
+              "changes": [
+                {
+                  "field": "messages",
+                  "value": {
+                    "messaging_product": "whatsapp",
+                    "metadata": {
+                      "display_phone_number": "51900000000",
+                      "phone_number_id": "100000000000001"
+                    },
+                    "contacts": [
+                      {
+                        "profile": {
+                          "name": "Usuario de prueba"
+                        },
+                        "wa_id": "51900000001"
+                      }
+                    ],
+                    "messages": [
+                      {
+                        "from": "51900000001",
+                        "id": "wamid.DEMO2",
+                        "timestamp": "1796367238",
+                        "type": "text",
+                        "text": {
+                          "body": "me llamo Ana"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "wamid.DEMO2",
+        "channel": "whatsapp",
+        "contact_id": "whatsapp:51900000001",
+        "conversation_id": "whatsapp:51900000001",
+        "received_at": "2026-12-04T06:53:58.000Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "me llamo Ana"
+          }
+        ],
+        "reply_context": "[contexto de respuesta]"
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Mucho gusto, Ana. Lo recordaré.",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Mucho gusto, Ana. Lo recordaré."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Mucho gusto, Ana. Lo recordaré."
+        }
+      ],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://graph.facebook.com/v23.0/100000000000001/messages",
+          "body": {
+            "messaging_product": "whatsapp",
+            "recipient_type": "individual",
+            "to": "51900000001",
+            "type": "text",
+            "text": {
+              "preview_url": false,
+              "body": "Mucho gusto, Ana. Lo recordaré."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "¿cómo me llamo?",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-hub-signature-256": "[firma válida, redactada]"
+        },
+        "body": {
+          "object": "whatsapp_business_account",
+          "entry": [
+            {
+              "id": "200000000000002",
+              "changes": [
+                {
+                  "field": "messages",
+                  "value": {
+                    "messaging_product": "whatsapp",
+                    "metadata": {
+                      "display_phone_number": "51900000000",
+                      "phone_number_id": "100000000000001"
+                    },
+                    "contacts": [
+                      {
+                        "profile": {
+                          "name": "Usuario de prueba"
+                        },
+                        "wa_id": "51900000001"
+                      }
+                    ],
+                    "messages": [
+                      {
+                        "from": "51900000001",
+                        "id": "wamid.DEMO3",
+                        "timestamp": "1796367238",
+                        "type": "text",
+                        "text": {
+                          "body": "¿cómo me llamo?"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "wamid.DEMO3",
+        "channel": "whatsapp",
+        "contact_id": "whatsapp:51900000001",
+        "conversation_id": "whatsapp:51900000001",
+        "received_at": "2026-12-04T06:53:58.000Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "¿cómo me llamo?"
+          }
+        ],
+        "reply_context": "[contexto de respuesta]"
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Te llamas Ana.",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Te llamas Ana."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Te llamas Ana."
+        }
+      ],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://graph.facebook.com/v23.0/100000000000001/messages",
+          "body": {
+            "messaging_product": "whatsapp",
+            "recipient_type": "individual",
+            "to": "51900000001",
+            "type": "text",
+            "text": {
+              "preview_url": false,
+              "body": "Te llamas Ana."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "quiero hablar con una persona",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-hub-signature-256": "[firma válida, redactada]"
+        },
+        "body": {
+          "object": "whatsapp_business_account",
+          "entry": [
+            {
+              "id": "200000000000002",
+              "changes": [
+                {
+                  "field": "messages",
+                  "value": {
+                    "messaging_product": "whatsapp",
+                    "metadata": {
+                      "display_phone_number": "51900000000",
+                      "phone_number_id": "100000000000001"
+                    },
+                    "contacts": [
+                      {
+                        "profile": {
+                          "name": "Usuario de prueba"
+                        },
+                        "wa_id": "51900000001"
+                      }
+                    ],
+                    "messages": [
+                      {
+                        "from": "51900000001",
+                        "id": "wamid.DEMO4",
+                        "timestamp": "1796367238",
+                        "type": "text",
+                        "text": {
+                          "body": "quiero hablar con una persona"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "wamid.DEMO4",
+        "channel": "whatsapp",
+        "contact_id": "whatsapp:51900000001",
+        "conversation_id": "whatsapp:51900000001",
+        "received_at": "2026-12-04T06:53:58.000Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "quiero hablar con una persona"
+          }
+        ],
+        "reply_context": "[contexto de respuesta]"
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Te paso con una persona del equipo. Te responderá por este mismo chat.",
+      "generated_by": "system:handoff",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+        }
+      ],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://graph.facebook.com/v23.0/100000000000001/messages",
+          "body": {
+            "messaging_product": "whatsapp",
+            "recipient_type": "individual",
+            "to": "51900000001",
+            "type": "text",
+            "text": {
+              "preview_url": false,
+              "body": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
