@@ -1,0 +1,113 @@
+{
+  "project": "bot-gateway",
+  "version": "0.1.0",
+  "generated_at": "2026-12-04T06:53:58.517Z",
+  "repo_url": null,
+  "repo_status": "pendiente de publicar",
+  "honesty": "source=synthetic: respuestas del doble determinista FakeLlm, no de un LLM; sus tokens son aproximados (caracteres/4). ollama:<modelo>: salida real local. Claude y Gemini: pendiente de corrida real (requiere gasto).",
+  "items": [
+    {
+      "id": "sim-demo-ana",
+      "title": "Simulador (canal propio firmado con HMAC v1)",
+      "kind": "conversation",
+      "channel": "sim",
+      "path": "conversations/sim-demo-ana.json",
+      "source": "synthetic"
+    },
+    {
+      "id": "sim-demo-ana",
+      "title": "Simulador (canal propio firmado con HMAC v1): traza",
+      "kind": "trace",
+      "channel": "sim",
+      "path": "traces/sim-demo-ana.json",
+      "source": "synthetic"
+    },
+    {
+      "id": "telegram-demo-ana",
+      "title": "Telegram Bot API (webhook con secret token)",
+      "kind": "conversation",
+      "channel": "telegram",
+      "path": "conversations/telegram-demo-ana.json",
+      "source": "synthetic"
+    },
+    {
+      "id": "telegram-demo-ana",
+      "title": "Telegram Bot API (webhook con secret token): traza",
+      "kind": "trace",
+      "channel": "telegram",
+      "path": "traces/telegram-demo-ana.json",
+      "source": "synthetic"
+    },
+    {
+      "id": "whatsapp-demo-ana",
+      "title": "WhatsApp Cloud API (X-Hub-Signature-256)",
+      "kind": "conversation",
+      "channel": "whatsapp",
+      "path": "conversations/whatsapp-demo-ana.json",
+      "source": "synthetic"
+    },
+    {
+      "id": "whatsapp-demo-ana",
+      "title": "WhatsApp Cloud API (X-Hub-Signature-256): traza",
+      "kind": "trace",
+      "channel": "whatsapp",
+      "path": "traces/whatsapp-demo-ana.json",
+      "source": "synthetic"
+    },
+    {
+      "id": "slack-demo-ana",
+      "title": "Slack Events API (firma v0)",
+      "kind": "conversation",
+      "channel": "slack",
+      "path": "conversations/slack-demo-ana.json",
+      "source": "synthetic"
+    },
+    {
+      "id": "slack-demo-ana",
+      "title": "Slack Events API (firma v0): traza",
+      "kind": "trace",
+      "channel": "slack",
+      "path": "traces/slack-demo-ana.json",
+      "source": "synthetic"
+    },
+    {
+      "id": "discord-demo-ana",
+      "title": "Discord interacciones (Ed25519, acuse diferido)",
+      "kind": "conversation",
+      "channel": "discord",
+      "path": "conversations/discord-demo-ana.json",
+      "source": "synthetic"
+    },
+    {
+      "id": "discord-demo-ana",
+      "title": "Discord interacciones (Ed25519, acuse diferido): traza",
+      "kind": "trace",
+      "channel": "discord",
+      "path": "traces/discord-demo-ana.json",
+      "source": "synthetic"
+    },
+    {
+      "id": "web-demo-ana",
+      "title": "Widget web (sesión firmada + SSE)",
+      "kind": "conversation",
+      "channel": "web",
+      "path": "conversations/web-demo-ana.json",
+      "source": "synthetic"
+    },
+    {
+      "id": "web-demo-ana",
+      "title": "Widget web (sesión firmada + SSE): traza",
+      "kind": "trace",
+      "channel": "web",
+      "path": "traces/web-demo-ana.json",
+      "source": "synthetic"
+    },
+    {
+      "id": "widget",
+      "title": "<bot-gateway-chat>: modo mock (respuestas simuladas en el navegador) o replay de conversations/*.json",
+      "kind": "widget",
+      "path": "widget/widget.js",
+      "source": "synthetic"
+    }
+  ]
+}

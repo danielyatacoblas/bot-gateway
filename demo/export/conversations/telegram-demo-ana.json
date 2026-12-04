@@ -1,0 +1,329 @@
+{
+  "id": "telegram-demo-ana",
+  "channel": "telegram",
+  "title": "Telegram Bot API (webhook con secret token)",
+  "source": "synthetic",
+  "note": "Payloads entrantes sintéticos con la forma de cada plataforma, firmados con claves de prueba. Llamadas salientes grabadas con un fetch falso: no se envió nada a ninguna plataforma.",
+  "capabilities": {
+    "maxButtons": 8,
+    "image": true,
+    "audio": false,
+    "location": true,
+    "maxTextLength": 4096
+  },
+  "mode_after": "human",
+  "turns": [
+    {
+      "role": "user",
+      "text": "hola",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-telegram-bot-api-secret-token": "[firma válida, redactada]"
+        },
+        "body": {
+          "update_id": 90001,
+          "message": {
+            "message_id": 90001,
+            "from": {
+              "id": 700000001,
+              "is_bot": false,
+              "first_name": "Usuario",
+              "language_code": "es"
+            },
+            "chat": {
+              "id": 700000001,
+              "first_name": "Usuario",
+              "type": "private"
+            },
+            "date": 1796367238,
+            "text": "hola"
+          }
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "90001",
+        "channel": "telegram",
+        "contact_id": "telegram:700000001",
+        "conversation_id": "telegram:700000001",
+        "received_at": "2026-12-04T06:53:58.000Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "hola"
+          }
+        ],
+        "reply_context": "[contexto de respuesta]"
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "(turno 1) Recibí: hola",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "(turno 1) Recibí: hola"
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "(turno 1) Recibí: hola"
+        }
+      ],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://api.telegram.org/bot<TELEGRAM_BOT_TOKEN>/sendMessage",
+          "body": {
+            "chat_id": 700000001,
+            "text": "(turno 1) Recibí: hola"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "me llamo Ana",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-telegram-bot-api-secret-token": "[firma válida, redactada]"
+        },
+        "body": {
+          "update_id": 90002,
+          "message": {
+            "message_id": 90002,
+            "from": {
+              "id": 700000001,
+              "is_bot": false,
+              "first_name": "Usuario",
+              "language_code": "es"
+            },
+            "chat": {
+              "id": 700000001,
+              "first_name": "Usuario",
+              "type": "private"
+            },
+            "date": 1796367238,
+            "text": "me llamo Ana"
+          }
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "90002",
+        "channel": "telegram",
+        "contact_id": "telegram:700000001",
+        "conversation_id": "telegram:700000001",
+        "received_at": "2026-12-04T06:53:58.000Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "me llamo Ana"
+          }
+        ],
+        "reply_context": "[contexto de respuesta]"
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Mucho gusto, Ana. Lo recordaré.",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Mucho gusto, Ana. Lo recordaré."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Mucho gusto, Ana. Lo recordaré."
+        }
+      ],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://api.telegram.org/bot<TELEGRAM_BOT_TOKEN>/sendMessage",
+          "body": {
+            "chat_id": 700000001,
+            "text": "Mucho gusto, Ana. Lo recordaré."
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "¿cómo me llamo?",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-telegram-bot-api-secret-token": "[firma válida, redactada]"
+        },
+        "body": {
+          "update_id": 90003,
+          "message": {
+            "message_id": 90003,
+            "from": {
+              "id": 700000001,
+              "is_bot": false,
+              "first_name": "Usuario",
+              "language_code": "es"
+            },
+            "chat": {
+              "id": 700000001,
+              "first_name": "Usuario",
+              "type": "private"
+            },
+            "date": 1796367238,
+            "text": "¿cómo me llamo?"
+          }
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "90003",
+        "channel": "telegram",
+        "contact_id": "telegram:700000001",
+        "conversation_id": "telegram:700000001",
+        "received_at": "2026-12-04T06:53:58.000Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "¿cómo me llamo?"
+          }
+        ],
+        "reply_context": "[contexto de respuesta]"
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Te llamas Ana.",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Te llamas Ana."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Te llamas Ana."
+        }
+      ],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://api.telegram.org/bot<TELEGRAM_BOT_TOKEN>/sendMessage",
+          "body": {
+            "chat_id": 700000001,
+            "text": "Te llamas Ana."
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "quiero hablar con una persona",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-telegram-bot-api-secret-token": "[firma válida, redactada]"
+        },
+        "body": {
+          "update_id": 90004,
+          "message": {
+            "message_id": 90004,
+            "from": {
+              "id": 700000001,
+              "is_bot": false,
+              "first_name": "Usuario",
+              "language_code": "es"
+            },
+            "chat": {
+              "id": 700000001,
+              "first_name": "Usuario",
+              "type": "private"
+            },
+            "date": 1796367238,
+            "text": "quiero hablar con una persona"
+          }
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "90004",
+        "channel": "telegram",
+        "contact_id": "telegram:700000001",
+        "conversation_id": "telegram:700000001",
+        "received_at": "2026-12-04T06:53:58.000Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "quiero hablar con una persona"
+          }
+        ],
+        "reply_context": "[contexto de respuesta]"
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Te paso con una persona del equipo. Te responderá por este mismo chat.",
+      "generated_by": "system:handoff",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+        }
+      ],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://api.telegram.org/bot<TELEGRAM_BOT_TOKEN>/sendMessage",
+          "body": {
+            "chat_id": 700000001,
+            "text": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+          }
+        }
+      ]
+    }
+  ]
+}
