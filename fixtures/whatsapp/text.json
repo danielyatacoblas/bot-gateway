@@ -1,0 +1,39 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "200000000000002",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "51900000000",
+              "phone_number_id": "100000000000001"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Ana Prueba"
+                },
+                "wa_id": "51900000001"
+              }
+            ],
+            "messages": [
+              {
+                "from": "51900000001",
+                "id": "wamid.HBgLNTE5MDAwMDAwMDEVAgASGBQzQUZBS0VGSVhUVVJFMDAwMDAw01AA==",
+                "timestamp": "1800000000",
+                "type": "text",
+                "text": {
+                  "body": "Hola, ¿tienen mesa para hoy?"
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}

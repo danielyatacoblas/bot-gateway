@@ -1,0 +1,42 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "200000000000002",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "51900000000",
+              "phone_number_id": "100000000000001"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Rosa Prueba"
+                },
+                "wa_id": "51900000003"
+              }
+            ],
+            "messages": [
+              {
+                "from": "51900000003",
+                "id": "wamid.HBgLNTE5MDAwMDAwMDEVAgASGBQzQUZBS0VGSVhUVVJFMDAwMDAw07AA==",
+                "timestamp": "1800000360",
+                "type": "location",
+                "location": {
+                  "latitude": -12.0464,
+                  "longitude": -77.0428,
+                  "name": "Plaza Mayor",
+                  "address": "Jr. de la Unión, Lima"
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}

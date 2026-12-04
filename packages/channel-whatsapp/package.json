@@ -1,0 +1,20 @@
+{
+  "name": "@bot-gateway/channel-whatsapp",
+  "private": true,
+  "version": "0.0.0",
+  "description": "WhatsApp Cloud API: verificación GET, X-Hub-Signature-256, ventana de 24 h y envío.",
+  "license": "Apache-2.0",
+  "author": "danielyatacoblas",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielyatacoblas/bot-gateway",
+    "directory": "packages/channel-whatsapp/package.json"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@bot-gateway/core": "workspace:*"
+  }
+}
