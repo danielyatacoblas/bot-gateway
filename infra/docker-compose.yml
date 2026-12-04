@@ -1,0 +1,42 @@
+# Local stack at $0. From the repo root:
+#   cp .env.example .env          # set SIM_WEBHOOK_SECRET, WEB_SESSION_SECRET, PANEL_PASSWORD (32+ chars)
+#   docker compose -f infra/docker-compose.yml up --build                    # mock LLM
+#   docker compose -f infra/docker-compose.yml --profile ollama up --build   # + local Ollama
+# Then: gateway http://localhost:8787 · demo page http://localhost:8080/site/
+name: bot-gateway
+
+services:
+  gateway:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile
+    env_file: ../.env
+    environment:
+      DB_PATH: /data/bot-gateway.db
+      OLLAMA_BASE_URL: http://ollama:11434
+      WEB_ALLOWED_ORIGINS: http://localhost:8080
+    ports:
+      - "8787:8787"
+    volumes:
+      - gateway-data:/data
+    restart: unless-stopped
+
+  # Static demo page and exported data (no backend needed).
+  demo:
+    image: nginx:1.29-alpine
+    volumes:
+      - ../demo:/usr/share/nginx/html:ro
+    ports:
+      - "8080:80"
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ollama"]
+    volumes:
+      - ollama-models:/root/.ollama
+    ports:
+      - "11434:11434"
+
+volumes:
+  gateway-data:
+  ollama-models:
