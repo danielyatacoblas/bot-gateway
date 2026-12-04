@@ -1,0 +1,42 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "200000000000002",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "51900000000",
+              "phone_number_id": "100000000000001"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Luis Prueba"
+                },
+                "wa_id": "51900000002"
+              }
+            ],
+            "messages": [
+              {
+                "from": "51900000002",
+                "id": "wamid.HBgLNTE5MDAwMDAwMDEVAgASGBQzQUZBS0VGSVhUVVJFMDAwMDAw06AA==",
+                "timestamp": "1800000300",
+                "type": "audio",
+                "audio": {
+                  "mime_type": "audio/ogg; codecs=opus",
+                  "sha256": "ZmFrZS1zaGEyNTYtYXVkaW8=",
+                  "id": "300000000000006",
+                  "voice": true
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}
