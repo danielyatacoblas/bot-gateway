@@ -1,0 +1,16 @@
+{
+  "team_id": "T000",
+  "api_app_id": "A000",
+  "event": {
+    "type": "app_mention",
+    "channel": "C000",
+    "user": "U000",
+    "text": "<@U0BOT> necesito ayuda con mi pedido",
+    "ts": "1800000120.000300",
+    "event_ts": "1800000120.000300",
+    "team": "T000"
+  },
+  "type": "event_callback",
+  "event_id": "Ev000000003",
+  "event_time": 1800000120
+}
