@@ -4,6 +4,10 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versio
 
 ## [Unreleased]
 
+### Fixed
+
+- CI now runs on pushes to `staging` and `develop` too, as documented; 0.1.0 only ran it on `main` and pull requests.
+
 ## [0.1.0] - 2026-12-04
 
 ### Added
