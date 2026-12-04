@@ -1,0 +1,20 @@
+{
+  "name": "@bot-gateway/channel-telegram",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Telegram Bot API: webhook con secret token, long polling y envío.",
+  "license": "Apache-2.0",
+  "author": "danielyatacoblas",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielyatacoblas/bot-gateway",
+    "directory": "packages/channel-telegram/package.json"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@bot-gateway/core": "workspace:*"
+  }
+}

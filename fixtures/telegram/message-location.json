@@ -1,0 +1,23 @@
+{
+  "update_id": 800000004,
+  "message": {
+    "message_id": 44,
+    "from": {
+      "id": 100000001,
+      "is_bot": false,
+      "first_name": "Ana",
+      "last_name": "Prueba",
+      "username": "ana_prueba",
+      "language_code": "es"
+    },
+    "chat": {
+      "id": 100000001,
+      "first_name": "Ana",
+      "last_name": "Prueba",
+      "username": "ana_prueba",
+      "type": "private"
+    },
+    "date": 1764000030,
+    "location": { "latitude": -12.0464, "longitude": -77.0428 }
+  }
+}

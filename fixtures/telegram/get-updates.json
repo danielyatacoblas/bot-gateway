@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "result": [
+    {
+      "update_id": 800000010,
+      "message": {
+        "message_id": 50,
+        "from": {
+          "id": 100000001,
+          "is_bot": false,
+          "first_name": "Ana",
+          "last_name": "Prueba",
+          "username": "ana_prueba",
+          "language_code": "es"
+        },
+        "chat": {
+          "id": 100000001,
+          "first_name": "Ana",
+          "last_name": "Prueba",
+          "username": "ana_prueba",
+          "type": "private"
+        },
+        "date": 1764000100,
+        "text": "Primer mensaje"
+      }
+    },
+    {
+      "update_id": 800000011,
+      "message": {
+        "message_id": 51,
+        "from": {
+          "id": 100000001,
+          "is_bot": false,
+          "first_name": "Ana",
+          "last_name": "Prueba",
+          "username": "ana_prueba",
+          "language_code": "es"
+        },
+        "chat": {
+          "id": 100000001,
+          "first_name": "Ana",
+          "last_name": "Prueba",
+          "username": "ana_prueba",
+          "type": "private"
+        },
+        "date": 1764000101,
+        "text": "Segundo mensaje"
+      }
+    }
+  ]
+}
