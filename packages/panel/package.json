@@ -1,0 +1,25 @@
+{
+  "name": "@bot-gateway/panel",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Panel mínimo: conversaciones, costo por conversación y bandeja humana (handoff).",
+  "license": "Apache-2.0",
+  "author": "danielyatacoblas",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielyatacoblas/bot-gateway",
+    "directory": "packages/panel/package.json"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@bot-gateway/core": "workspace:*",
+    "hono": "^4.13.23"
+  },
+  "devDependencies": {
+    "@bot-gateway/agent": "workspace:*",
+    "@bot-gateway/channel-sim": "workspace:*"
+  }
+}

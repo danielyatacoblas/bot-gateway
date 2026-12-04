@@ -1,0 +1,29 @@
+{
+  "update_id": 800000005,
+  "message": {
+    "message_id": 45,
+    "from": {
+      "id": 100000001,
+      "is_bot": false,
+      "first_name": "Ana",
+      "last_name": "Prueba",
+      "username": "ana_prueba",
+      "language_code": "es"
+    },
+    "chat": {
+      "id": 100000001,
+      "first_name": "Ana",
+      "last_name": "Prueba",
+      "username": "ana_prueba",
+      "type": "private"
+    },
+    "date": 1764000040,
+    "voice": {
+      "duration": 3,
+      "mime_type": "audio/ogg",
+      "file_id": "AwACAgEAAxkBAAMtFakeVoice",
+      "file_unique_id": "AgADfake0004",
+      "file_size": 7800
+    }
+  }
+}

@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>bot-gateway · un agente, muchos canales</title>
+    <meta
+      name="description"
+      content="Demo de bot-gateway: el mismo agente en seis canales de mensajería, con trazas, costo y widget web. Datos sintéticos, sin cuentas ni costo."
+    />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="../export/widget/widget.js"></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#canales">Saltar a la demo</a>
+
+    <header class="topbar">
+      <a class="brand" href="#problema" aria-label="bot-gateway, inicio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        bot-gateway
+      </a>
+      <nav aria-label="Escenas">
+        <ol class="steps">
+          <li><a href="#problema"><span>1</span> Problema</a></li>
+          <li><a href="#canales"><span>2</span> 6 canales</a></li>
+          <li><a href="#trazas"><span>3</span> Trazas y costo</a></li>
+          <li><a href="#widget"><span>4</span> Widget</a></li>
+          <li><a href="#arquitectura"><span>5</span> Arquitectura</a></li>
+          <li><a href="#cierre"><span>6</span> Cierre</a></li>
+        </ol>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 1. Problema -->
+      <section id="problema" class="scene scene-hero" aria-labelledby="t-problema">
+        <div class="hero-inner">
+          <p class="eyebrow">bot-gateway · gateway multicanal para agentes</p>
+          <h1 id="t-problema">Un agente,<br /><span class="grad">muchos canales.</span></h1>
+          <ul class="pains">
+            <li>
+              <strong>Cada plataforma firma distinto.</strong>
+              HMAC, Ed25519, secret token, firma v0: una verificación por canal.
+            </li>
+            <li>
+              <strong>Cada una reintenta y exige acuse a su manera.</strong>
+              Duplicados, plazos de 3 s, acuses diferidos.
+            </li>
+            <li>
+              <strong>Cada una formatea distinto.</strong>
+              Botones, límites de texto, imágenes y audio que no todas aceptan.
+            </li>
+          </ul>
+          <p class="hero-claim">
+            El gateway lo normaliza: verifica, deduplica, encola y degrada la respuesta según lo que
+            cada canal soporta. El agente solo ve mensajes limpios.
+          </p>
+          <div class="hero-chips">
+            <span class="chip c-sim">Simulador</span>
+            <span class="chip c-telegram">Telegram</span>
+            <span class="chip c-whatsapp">WhatsApp</span>
+            <span class="chip c-slack">Slack</span>
+            <span class="chip c-discord">Discord</span>
+            <span class="chip c-web">Web</span>
+          </div>
+          <p class="honesty-line">
+            <span class="tag-synthetic">source: synthetic</span>
+            Datos de demo generados con un doble determinista. Sin cuentas reales ni costo.
+          </p>
+        </div>
+      </section>
+
+      <!-- 2. Seis canales -->
+      <section id="canales" class="scene" aria-labelledby="t-canales">
+        <div class="scene-head">
+          <div>
+            <p class="eyebrow">Escena 2</p>
+            <h2 id="t-canales">El mismo agente en 6 canales</h2>
+            <p class="lede">
+              Cuatro turnos idénticos: saludo, nombre, memoria y pedido de una persona. Cada columna
+              recibe el payload real de su plataforma (firmado con claves de prueba) y responde por su
+              API grabada.
+            </p>
+          </div>
+          <div class="scene-actions">
+            <button id="play" class="btn-primary" type="button">
+              <span class="btn-icon" aria-hidden="true"></span>
+              <span class="btn-label">Reproducir</span>
+            </button>
+            <p id="play-status" class="play-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+        <div id="channels" class="channels" aria-live="off">
+          <p class="loading">Cargando conversaciones…</p>
+        </div>
+      </section>
+
+      <!-- 3. Trazas y costo -->
+      <section id="trazas" class="scene" aria-labelledby="t-trazas">
+        <div class="scene-head">
+          <div>
+            <p class="eyebrow">Escena 3</p>
+            <h2 id="t-trazas">Trazas y costo por canal</h2>
+            <p class="lede">
+              Cada conversación deja una traza: pasos de entrada, llamadas al modelo y salidas, con
+              tokens, latencia y costo estimado.
+            </p>
+          </div>
+          <div class="scene-badges">
+            <span class="tag-synthetic big">source: synthetic</span>
+            <span class="tag-pending">Claude / Gemini: pendiente de corrida real</span>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="trace-table" class="trace-table">
+            <caption class="sr-only">
+              Trazas por canal: pasos, tokens, latencia y costo
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Canal</th>
+                <th scope="col">Pasos de la traza</th>
+                <th scope="col" class="num">Llamadas al modelo</th>
+                <th scope="col" class="num">Tokens</th>
+                <th scope="col" class="num">Latencia</th>
+                <th scope="col" class="num">cost_usd_estimated</th>
+                <th scope="col" class="num">Equivalente Haiku 5.5 (est.)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td colspan="7" class="loading">Cargando trazas…</td>
+              </tr>
+            </tbody>
+            <tfoot></tfoot>
+          </table>
+        </div>
+        <div class="legend">
+          <span><i class="dot in"></i> entrada (webhook)</span>
+          <span><i class="dot llm"></i> llamada al modelo</span>
+          <span><i class="dot out"></i> salida al canal</span>
+        </div>
+        <div class="notes">
+          <p id="honesty" class="note"></p>
+          <p id="price-source" class="note"></p>
+        </div>
+      </section>
+
+      <!-- 4. Widget -->
+      <section id="widget" class="scene" aria-labelledby="t-widget">
+        <div class="scene-head">
+          <div>
+            <p class="eyebrow">Escena 4</p>
+            <h2 id="t-widget">Widget web embebido</h2>
+            <p class="lede">
+              <code>&lt;bot-gateway-chat&gt;</code> es un web component sin dependencias. Aquí corre
+              en modo <strong>mock</strong> (reglas en el navegador, sin red) y en modo
+              <strong>replay</strong> (reproduce la conversación grabada del canal web).
+            </p>
+          </div>
+        </div>
+        <div class="widgets">
+          <figure class="widget-card" id="widget-mock">
+            <figcaption>
+              <span class="mode-pill">mode="mock"</span>
+              Escribe «me llamo Ana» y luego «¿cómo me llamo?».
+            </figcaption>
+            <bot-gateway-chat
+              mode="mock"
+              heading="Asistente de demo"
+              mock-delay="600"
+            ></bot-gateway-chat>
+          </figure>
+          <figure class="widget-card" id="widget-replay">
+            <figcaption>
+              <span class="mode-pill">mode="replay"</span>
+              Conversación grabada del canal web.
+            </figcaption>
+            <bot-gateway-chat
+              mode="replay"
+              src="../export/conversations/web-demo-ana.json"
+              heading="Conversación grabada"
+              delay="900"
+            ></bot-gateway-chat>
+          </figure>
+          <div class="widget-code">
+            <p class="code-title">Integración</p>
+            <pre><code>&lt;script type="module"
+  src="widget.js"&gt;&lt;/script&gt;
+
+&lt;bot-gateway-chat
+  mode="mock"&gt;
+&lt;/bot-gateway-chat&gt;
+
+&lt;bot-gateway-chat
+  mode="replay"
+  src="conversation.json"&gt;
+&lt;/bot-gateway-chat&gt;
+
+&lt;bot-gateway-chat
+  mode="live"
+  endpoint="https://…"&gt;
+&lt;/bot-gateway-chat&gt;</code></pre>
+            <ul class="facts">
+              <li>Texto pintado con <code>textContent</code>, nunca HTML.</li>
+              <li>Siempre muestra la fuente real de la respuesta.</li>
+              <li>Modo live: sesión firmada + SSE.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Arquitectura -->
+      <section id="arquitectura" class="scene" aria-labelledby="t-arq">
+        <div class="scene-head">
+          <div>
+            <p class="eyebrow">Escena 5</p>
+            <h2 id="t-arq">Arquitectura</h2>
+            <p class="lede">
+              El webhook responde rápido y solo encola. Un worker aparte decide, llama al agente y
+              entrega por la API de cada canal.
+            </p>
+          </div>
+        </div>
+
+        <div id="diagram" class="diagram" role="img" aria-label="Flujo del gateway">
+          <div class="lane">
+            <p class="lane-title"><span>Entrada</span> síncrona · acuse en menos de 3 s</p>
+            <ol class="flow">
+              <li class="node n-edge"><b>Webhook</b><small>POST de la plataforma</small></li>
+              <li class="node n-sec"><b>Verificar firma</b><small>HMAC · Ed25519 · token</small></li>
+              <li class="node"><b>Control</b><small>PING, url_verification</small></li>
+              <li class="node"><b>Parsear</b><small>mensaje normalizado</small></li>
+              <li class="node n-store"><b>Idempotencia + cola</b><small>descarta reintentos</small></li>
+              <li class="node n-edge"><b>Acuse</b><small>200 · Discord {type:5}</small></li>
+            </ol>
+          </div>
+          <div class="lane-link" aria-hidden="true"><span>cola de entrada</span></div>
+          <div class="lane">
+            <p class="lane-title"><span>Worker</span> asíncrono</p>
+            <ol class="flow">
+              <li class="node n-guard"><b>Modo humano</b><small>si está activo, no responde</small></li>
+              <li class="node n-guard"><b>Handoff</b><small>«quiero una persona»</small></li>
+              <li class="node n-guard"><b>Rate limit</b><small>por contacto</small></li>
+              <li class="node n-guard"><b>Tope de gasto</b><small>presupuesto diario</small></li>
+              <li class="node n-agent"><b>Agente</b><small>LLM + memoria</small></li>
+              <li class="node n-store"><b>Costo + cola de salida</b><small>traza y reintentos</small></li>
+              <li class="node"><b>Degradar</b><small>según capacidades</small></li>
+              <li class="node n-edge"><b>API del canal</b><small>sendMessage, PATCH…</small></li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="packages">
+          <p class="code-title">Paquetes del monorepo</p>
+          <ul class="pkg-list">
+            <li class="pkg core">core</li>
+            <li class="pkg core">agent</li>
+            <li class="pkg chn">channel-sim</li>
+            <li class="pkg chn">channel-telegram</li>
+            <li class="pkg chn">channel-whatsapp</li>
+            <li class="pkg chn">channel-slack</li>
+            <li class="pkg chn">channel-discord</li>
+            <li class="pkg chn">channel-web</li>
+            <li class="pkg ops">panel</li>
+            <li class="pkg ops">otel</li>
+            <li class="pkg ops">server</li>
+            <li class="pkg ops">simulator</li>
+            <li class="pkg ops">demo</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. Cierre -->
+      <section id="cierre" class="scene scene-end" aria-labelledby="t-cierre">
+        <div class="end-inner">
+          <span class="brand-mark big" aria-hidden="true"></span>
+          <h2 id="t-cierre">bot-gateway</h2>
+          <p class="end-meta">Apache-2.0 · demo sin cuentas ni costo</p>
+          <ul class="end-points">
+            <li>6 canales con firma verificada</li>
+            <li>Memoria, handoff y modo humano</li>
+            <li>Trazas con costo estimado</li>
+            <li>Widget web sin dependencias</li>
+          </ul>
+          <p class="repo">
+            <span class="repo-url">github.com/danielyatacoblas/bot-gateway</span>
+            <span class="repo-status">(pendiente de publicar)</span>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>
+        bot-gateway · datos de demo <span class="tag-synthetic">source: synthetic</span> · ninguna
+        llamada salió a una plataforma real.
+      </p>
+    </footer>
+  </body>
+</html>

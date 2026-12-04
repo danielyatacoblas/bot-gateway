@@ -1,0 +1,19 @@
+{
+  "team_id": "T000",
+  "api_app_id": "A000",
+  "event": {
+    "type": "message",
+    "channel": "C000",
+    "channel_type": "channel",
+    "user": "U0BOT",
+    "bot_id": "B000",
+    "app_id": "A000",
+    "text": "eco: Hola, ¿cuál es el horario?",
+    "ts": "1800000001.000100",
+    "thread_ts": "1800000000.000100",
+    "event_ts": "1800000001.000100"
+  },
+  "type": "event_callback",
+  "event_id": "Ev000000004",
+  "event_time": 1800000001
+}

@@ -1,0 +1,15 @@
+{
+  "update_id": 800000007,
+  "message": {
+    "message_id": 46,
+    "from": {
+      "id": 900000001,
+      "is_bot": true,
+      "first_name": "Demo Gateway",
+      "username": "demo_gateway_bot"
+    },
+    "chat": { "id": -1000000000001, "title": "Grupo de prueba", "type": "supergroup" },
+    "date": 1764000050,
+    "text": "Mensaje automático de otro bot"
+  }
+}

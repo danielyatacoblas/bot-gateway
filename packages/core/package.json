@@ -1,0 +1,21 @@
+{
+  "name": "@bot-gateway/core",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Tipos del mensaje normalizado, firma de webhooks, Store/Queue SQLite y núcleo del gateway.",
+  "license": "Apache-2.0",
+  "author": "danielyatacoblas",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielyatacoblas/bot-gateway",
+    "directory": "packages/core/package.json"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {},
+  "dependencies": {
+    "@opentelemetry/api": "^1.10.0"
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "id": "slack-demo-ana",
+  "channel": "slack",
+  "title": "Slack Events API (firma v0)",
+  "source": "synthetic",
+  "note": "Payloads entrantes sintéticos con la forma de cada plataforma, firmados con claves de prueba. Llamadas salientes grabadas con un fetch falso: no se envió nada a ninguna plataforma.",
+  "capabilities": {
+    "maxButtons": 5,
+    "image": true,
+    "audio": false,
+    "location": false,
+    "maxTextLength": 3000
+  },
+  "mode_after": "human",
+  "turns": [
+    {
+      "role": "user",
+      "text": "hola",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-slack-request-timestamp": "1796367238",
+          "x-slack-signature": "[firma válida, redactada]"
+        },
+        "body": {
+          "team_id": "T000",
+          "api_app_id": "A000",
+          "event": {
+            "type": "message",
+            "channel": "D000DEMO",
+            "channel_type": "channel",
+            "user": "U000DEMO",
+            "text": "hola",
+            "ts": "1796367238.000100",
+            "event_ts": "1796367238.000100"
+          },
+          "type": "event_callback",
+          "event_id": "Ev0DEMO1",
+          "event_time": 1796367238
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "Ev0DEMO1",
+        "channel": "slack",
+        "contact_id": "slack:T000:U000DEMO",
+        "conversation_id": "slack:D000DEMO:1796367238.000100",
+        "received_at": "2026-12-04T06:53:58.000Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "hola"
+          }
+        ],
+        "reply_context": "[contexto de respuesta]"
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "(turno 1) Recibí: hola",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "(turno 1) Recibí: hola"
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "(turno 1) Recibí: hola"
+        }
+      ],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://slack.com/api/chat.postMessage",
+          "body": {
+            "channel": "D000DEMO",
+            "thread_ts": "1796367238.000100",
+            "text": "(turno 1) Recibí: hola"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "me llamo Ana",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-slack-request-timestamp": "1796367238",
+          "x-slack-signature": "[firma válida, redactada]"
+        },
+        "body": {
+          "team_id": "T000",
+          "api_app_id": "A000",
+          "event": {
+            "type": "message",
+            "channel": "D000DEMO",
+            "channel_type": "channel",
+            "user": "U000DEMO",
+            "text": "me llamo Ana",
+            "ts": "1796367238.000100",
+            "event_ts": "1796367238.000100"
+          },
+          "type": "event_callback",
+          "event_id": "Ev0DEMO2",
+          "event_time": 1796367238
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "Ev0DEMO2",
+        "channel": "slack",
+        "contact_id": "slack:T000:U000DEMO",
+        "conversation_id": "slack:D000DEMO:1796367238.000100",
+        "received_at": "2026-12-04T06:53:58.000Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "me llamo Ana"
+          }
+        ],
+        "reply_context": "[contexto de respuesta]"
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Mucho gusto, Ana. Lo recordaré.",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Mucho gusto, Ana. Lo recordaré."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Mucho gusto, Ana. Lo recordaré."
+        }
+      ],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://slack.com/api/chat.postMessage",
+          "body": {
+            "channel": "D000DEMO",
+            "thread_ts": "1796367238.000100",
+            "text": "Mucho gusto, Ana. Lo recordaré."
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "¿cómo me llamo?",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-slack-request-timestamp": "1796367238",
+          "x-slack-signature": "[firma válida, redactada]"
+        },
+        "body": {
+          "team_id": "T000",
+          "api_app_id": "A000",
+          "event": {
+            "type": "message",
+            "channel": "D000DEMO",
+            "channel_type": "channel",
+            "user": "U000DEMO",
+            "text": "¿cómo me llamo?",
+            "ts": "1796367238.000100",
+            "event_ts": "1796367238.000100"
+          },
+          "type": "event_callback",
+          "event_id": "Ev0DEMO3",
+          "event_time": 1796367238
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "Ev0DEMO3",
+        "channel": "slack",
+        "contact_id": "slack:T000:U000DEMO",
+        "conversation_id": "slack:D000DEMO:1796367238.000100",
+        "received_at": "2026-12-04T06:53:58.000Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "¿cómo me llamo?"
+          }
+        ],
+        "reply_context": "[contexto de respuesta]"
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Te llamas Ana.",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Te llamas Ana."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Te llamas Ana."
+        }
+      ],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://slack.com/api/chat.postMessage",
+          "body": {
+            "channel": "D000DEMO",
+            "thread_ts": "1796367238.000100",
+            "text": "Te llamas Ana."
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "quiero hablar con una persona",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-slack-request-timestamp": "1796367238",
+          "x-slack-signature": "[firma válida, redactada]"
+        },
+        "body": {
+          "team_id": "T000",
+          "api_app_id": "A000",
+          "event": {
+            "type": "message",
+            "channel": "D000DEMO",
+            "channel_type": "channel",
+            "user": "U000DEMO",
+            "text": "quiero hablar con una persona",
+            "ts": "1796367238.000100",
+            "event_ts": "1796367238.000100"
+          },
+          "type": "event_callback",
+          "event_id": "Ev0DEMO4",
+          "event_time": 1796367238
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "Ev0DEMO4",
+        "channel": "slack",
+        "contact_id": "slack:T000:U000DEMO",
+        "conversation_id": "slack:D000DEMO:1796367238.000100",
+        "received_at": "2026-12-04T06:53:58.000Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "quiero hablar con una persona"
+          }
+        ],
+        "reply_context": "[contexto de respuesta]"
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Te paso con una persona del equipo. Te responderá por este mismo chat.",
+      "generated_by": "system:handoff",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+        }
+      ],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://slack.com/api/chat.postMessage",
+          "body": {
+            "channel": "D000DEMO",
+            "thread_ts": "1796367238.000100",
+            "text": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@bot-gateway/agent",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Agente simple y proveedores LLM (Claude; doble determinista para pruebas).",
+  "license": "Apache-2.0",
+  "author": "danielyatacoblas",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielyatacoblas/bot-gateway",
+    "directory": "packages/agent/package.json"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {},
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "@bot-gateway/core": "workspace:*"
+  }
+}

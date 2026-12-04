@@ -1,0 +1,20 @@
+{
+  "id": "1300000000000000004",
+  "application_id": "100000000000000001",
+  "type": 2,
+  "token": "tok_dm.prueba",
+  "version": 1,
+  "channel_id": "300000000000000009",
+  "channel": { "id": "300000000000000009", "type": 1 },
+  "user": { "id": "500000000000000003", "username": "beto_prueba", "global_name": "Beto" },
+  "locale": "es-419",
+  "context": 1,
+  "authorizing_integration_owners": { "1": "500000000000000003" },
+  "entitlements": [],
+  "data": {
+    "id": "400000000000000001",
+    "name": "preguntar",
+    "type": 1,
+    "options": [{ "name": "texto", "type": 3, "value": "hola desde un DM" }]
+  }
+}

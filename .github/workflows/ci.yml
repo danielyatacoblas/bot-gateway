@@ -1,0 +1,37 @@
+# CI solo con mocks: ninguna llamada a LLM pagos ni a plataformas de mensajería.
+# Los canales usan payloads sintéticos y `fetch` falso; el agente, el doble determinista.
+# Corre en cada push a main/develop/staging y en cada PR.
+# TODO antes de publicar: fijar cada acción por SHA (supply chain) y añadir escaneo de secretos (gitleaks).
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  # Candado: aunque alguien añada un secreto al repo, CI no puede gastar.
+  LLM_PROVIDER: fake
+  ALLOW_PAID_LLM: "false"
+  ANTHROPIC_API_KEY: ""
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm test
+      - name: demo export (doble determinista, sin red)
+        run: pnpm demo:export --llm fake --out "$RUNNER_TEMP/demo"
+      - run: pnpm audit --prod

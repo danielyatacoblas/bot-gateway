@@ -1,0 +1,305 @@
+{
+  "id": "sim-demo-ana",
+  "channel": "sim",
+  "title": "Simulador (canal propio firmado con HMAC v1)",
+  "source": "synthetic",
+  "note": "Payloads entrantes sintéticos con la forma de cada plataforma, firmados con claves de prueba. Llamadas salientes grabadas con un fetch falso: no se envió nada a ninguna plataforma.",
+  "capabilities": {
+    "maxButtons": 3,
+    "image": true,
+    "audio": false,
+    "location": true,
+    "maxTextLength": 4096
+  },
+  "mode_after": "human",
+  "turns": [
+    {
+      "role": "user",
+      "text": "hola",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-sim-timestamp": "1796367238",
+          "x-sim-signature": "[firma válida, redactada]"
+        },
+        "body": {
+          "updates": [
+            {
+              "update_id": "sim-0001",
+              "date": 1796367238,
+              "user": {
+                "id": "ana"
+              },
+              "text": "hola"
+            }
+          ]
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "sim-0001",
+        "channel": "sim",
+        "contact_id": "sim:ana",
+        "conversation_id": "sim:ana",
+        "received_at": "2026-12-04T06:53:58.000Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "hola"
+          }
+        ]
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "(turno 1) Recibí: hola",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "(turno 1) Recibí: hola"
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "(turno 1) Recibí: hola"
+        }
+      ],
+      "outbound": [
+        {
+          "channel_call": "SimChannel.send (memoria)",
+          "parts": [
+            {
+              "type": "text",
+              "text": "(turno 1) Recibí: hola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "me llamo Ana",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-sim-timestamp": "1796367238",
+          "x-sim-signature": "[firma válida, redactada]"
+        },
+        "body": {
+          "updates": [
+            {
+              "update_id": "sim-0002",
+              "date": 1796367238,
+              "user": {
+                "id": "ana"
+              },
+              "text": "me llamo Ana"
+            }
+          ]
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "sim-0002",
+        "channel": "sim",
+        "contact_id": "sim:ana",
+        "conversation_id": "sim:ana",
+        "received_at": "2026-12-04T06:53:58.000Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "me llamo Ana"
+          }
+        ]
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Mucho gusto, Ana. Lo recordaré.",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Mucho gusto, Ana. Lo recordaré."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Mucho gusto, Ana. Lo recordaré."
+        }
+      ],
+      "outbound": [
+        {
+          "channel_call": "SimChannel.send (memoria)",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Mucho gusto, Ana. Lo recordaré."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "¿cómo me llamo?",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-sim-timestamp": "1796367238",
+          "x-sim-signature": "[firma válida, redactada]"
+        },
+        "body": {
+          "updates": [
+            {
+              "update_id": "sim-0003",
+              "date": 1796367238,
+              "user": {
+                "id": "ana"
+              },
+              "text": "¿cómo me llamo?"
+            }
+          ]
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "sim-0003",
+        "channel": "sim",
+        "contact_id": "sim:ana",
+        "conversation_id": "sim:ana",
+        "received_at": "2026-12-04T06:53:58.000Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "¿cómo me llamo?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Te llamas Ana.",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Te llamas Ana."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Te llamas Ana."
+        }
+      ],
+      "outbound": [
+        {
+          "channel_call": "SimChannel.send (memoria)",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Te llamas Ana."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "quiero hablar con una persona",
+      "webhook": {
+        "headers": {
+          "content-type": "application/json",
+          "x-sim-timestamp": "1796367238",
+          "x-sim-signature": "[firma válida, redactada]"
+        },
+        "body": {
+          "updates": [
+            {
+              "update_id": "sim-0004",
+              "date": 1796367238,
+              "user": {
+                "id": "ana"
+              },
+              "text": "quiero hablar con una persona"
+            }
+          ]
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "sim-0004",
+        "channel": "sim",
+        "contact_id": "sim:ana",
+        "conversation_id": "sim:ana",
+        "received_at": "2026-12-04T06:53:58.000Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "quiero hablar con una persona"
+          }
+        ]
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Te paso con una persona del equipo. Te responderá por este mismo chat.",
+      "generated_by": "system:handoff",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+        }
+      ],
+      "outbound": [
+        {
+          "channel_call": "SimChannel.send (memoria)",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

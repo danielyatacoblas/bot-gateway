@@ -1,0 +1,28 @@
+{
+  "id": "1300000000000000002",
+  "application_id": "100000000000000001",
+  "type": 2,
+  "token": "tok_comando.prueba-AbC_123",
+  "version": 1,
+  "guild_id": "200000000000000001",
+  "channel_id": "300000000000000002",
+  "channel": { "id": "300000000000000002", "type": 0, "name": "general" },
+  "member": {
+    "user": { "id": "500000000000000002", "username": "ana_prueba", "global_name": "Ana" },
+    "roles": [],
+    "nick": null,
+    "permissions": "2248473465835073"
+  },
+  "app_permissions": "2248473465835073",
+  "locale": "es-ES",
+  "guild_locale": "es-ES",
+  "context": 0,
+  "authorizing_integration_owners": { "0": "200000000000000001" },
+  "entitlements": [],
+  "data": {
+    "id": "400000000000000001",
+    "name": "preguntar",
+    "type": 1,
+    "options": [{ "name": "texto", "type": 3, "value": "¿Qué horario tienen?" }]
+  }
+}

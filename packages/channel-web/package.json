@@ -1,0 +1,22 @@
+{
+  "name": "@bot-gateway/channel-web",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Canal web: sesión firmada, CORS por origen, SSE y el web component <bot-gateway-chat>.",
+  "license": "Apache-2.0",
+  "author": "danielyatacoblas",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielyatacoblas/bot-gateway",
+    "directory": "packages/channel-web/package.json"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./widget": "./widget/bot-gateway-chat.js"
+  },
+  "dependencies": {
+    "@bot-gateway/core": "workspace:*",
+    "hono": "^4.13.23"
+  }
+}
