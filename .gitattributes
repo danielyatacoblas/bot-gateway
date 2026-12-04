@@ -1,0 +1,5 @@
+# LF everywhere, also on Windows checkouts (Biome checks line endings).
+* text=auto eol=lf
+*.png binary
+*.gif binary
+*.mp4 binary

@@ -1,0 +1,42 @@
+{
+  "name": "bot-gateway",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Un agente de IA detrás de varios canales de mensajería, con simulador sin cuentas.",
+  "license": "Apache-2.0",
+  "author": "danielyatacoblas",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielyatacoblas/bot-gateway"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "check": "pnpm lint && pnpm typecheck && pnpm test",
+    "sim": "pnpm --filter @bot-gateway/simulator sim",
+    "dev": "pnpm --filter @bot-gateway/server dev",
+    "demo:export": "pnpm --filter @bot-gateway/demo demo:export",
+    "record:demo": "node scripts/record-demo.mjs",
+    "capture:screens": "node scripts/capture-screens.mjs",
+    "test:coverage": "vitest run --coverage",
+    "demo:local": "node scripts/demo-local.mjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
+    "@types/node": "^24.19.4",
+    "@vitest/coverage-v8": "^5.1.2",
+    "happy-dom": "^21.0.4",
+    "playwright-core": "^1.65.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "packageManager": "pnpm@12.18.0"
+}

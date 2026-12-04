@@ -1,0 +1,11 @@
+packages:
+  - "packages/*"
+
+# esbuild trae su binario como dependencia opcional; su postinstall no hace falta.
+allowBuilds:
+  esbuild: false
+
+# GHSA-x3ff-w252-2g7j (maleabilidad Ed25519). Llega por @anthropic-ai/sdk > standardwebhooks;
+# el gateway no lo usa (Discord verifica con node:crypto), pero se fuerza la versión parcheada.
+overrides:
+  "@stablelib/ed25519": ">=2.1.0"
