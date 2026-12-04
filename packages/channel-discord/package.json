@@ -1,0 +1,20 @@
+{
+  "name": "@bot-gateway/channel-discord",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Discord interacciones: firma Ed25519, PING/PONG, acuse diferido y seguimiento.",
+  "license": "Apache-2.0",
+  "author": "danielyatacoblas",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielyatacoblas/bot-gateway",
+    "directory": "packages/channel-discord/package.json"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@bot-gateway/core": "workspace:*"
+  }
+}

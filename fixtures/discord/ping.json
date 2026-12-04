@@ -1,0 +1,8 @@
+{
+  "id": "1300000000000000001",
+  "application_id": "100000000000000001",
+  "type": 1,
+  "token": "tok_ping.prueba",
+  "version": 1,
+  "user": { "id": "500000000000000001", "username": "discord", "bot": false }
+}

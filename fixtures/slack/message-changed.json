@@ -1,0 +1,29 @@
+{
+  "team_id": "T000",
+  "api_app_id": "A000",
+  "event": {
+    "type": "message",
+    "subtype": "message_changed",
+    "hidden": true,
+    "channel": "C000",
+    "channel_type": "channel",
+    "message": {
+      "type": "message",
+      "user": "U000",
+      "text": "Hola, ¿cuál es el horario de atención?",
+      "ts": "1800000000.000100",
+      "edited": { "user": "U000", "ts": "1800000030.000000" }
+    },
+    "previous_message": {
+      "type": "message",
+      "user": "U000",
+      "text": "Hola, ¿cuál es el horario?",
+      "ts": "1800000000.000100"
+    },
+    "ts": "1800000030.000400",
+    "event_ts": "1800000030.000400"
+  },
+  "type": "event_callback",
+  "event_id": "Ev000000005",
+  "event_time": 1800000030
+}

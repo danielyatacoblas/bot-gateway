@@ -1,0 +1,30 @@
+{
+  "name": "@bot-gateway/demo",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Exporta la demo del portafolio: conversaciones por canal, trazas con source honesto y el widget.",
+  "license": "Apache-2.0",
+  "author": "danielyatacoblas",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielyatacoblas/bot-gateway",
+    "directory": "packages/demo/package.json"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "demo:export": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@bot-gateway/core": "workspace:*",
+    "@bot-gateway/agent": "workspace:*",
+    "@bot-gateway/channel-sim": "workspace:*",
+    "@bot-gateway/channel-telegram": "workspace:*",
+    "@bot-gateway/channel-whatsapp": "workspace:*",
+    "@bot-gateway/channel-slack": "workspace:*",
+    "@bot-gateway/channel-discord": "workspace:*",
+    "@bot-gateway/channel-web": "workspace:*"
+  }
+}

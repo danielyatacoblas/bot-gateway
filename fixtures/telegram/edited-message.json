@@ -1,0 +1,24 @@
+{
+  "update_id": 800000006,
+  "edited_message": {
+    "message_id": 41,
+    "from": {
+      "id": 100000001,
+      "is_bot": false,
+      "first_name": "Ana",
+      "last_name": "Prueba",
+      "username": "ana_prueba",
+      "language_code": "es"
+    },
+    "chat": {
+      "id": 100000001,
+      "first_name": "Ana",
+      "last_name": "Prueba",
+      "username": "ana_prueba",
+      "type": "private"
+    },
+    "date": 1764000000,
+    "edit_date": 1764000065,
+    "text": "Hola, ¿qué horarios tienen el sábado?"
+  }
+}

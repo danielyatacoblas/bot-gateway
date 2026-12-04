@@ -1,0 +1,32 @@
+{
+  "id": "1300000000000000003",
+  "application_id": "100000000000000001",
+  "type": 3,
+  "token": "tok_boton.prueba",
+  "version": 1,
+  "guild_id": "200000000000000001",
+  "channel_id": "300000000000000002",
+  "member": {
+    "user": { "id": "500000000000000002", "username": "ana_prueba", "global_name": "Ana" },
+    "roles": [],
+    "nick": null
+  },
+  "locale": "es-ES",
+  "context": 0,
+  "message": {
+    "id": "600000000000000001",
+    "channel_id": "300000000000000002",
+    "content": "¿Algo más?",
+    "author": { "id": "100000000000000001", "username": "bot-prueba", "bot": true },
+    "components": [
+      {
+        "type": 1,
+        "components": [
+          { "type": 2, "style": 1, "label": "Sí", "custom_id": "s" },
+          { "type": 2, "style": 1, "label": "No", "custom_id": "n" }
+        ]
+      }
+    ]
+  },
+  "data": { "custom_id": "s", "component_type": 2 }
+}

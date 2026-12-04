@@ -1,0 +1,6 @@
+project_id          = "your-gcp-project"
+region              = "us-central1"
+image               = "us-central1-docker.pkg.dev/your-gcp-project/bot-gateway/gateway:0.1.0"
+llm_provider        = "fake"
+web_allowed_origins = ["https://your-portfolio.example"]
+budget_per_day_usd  = 1

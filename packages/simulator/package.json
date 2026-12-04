@@ -1,0 +1,26 @@
+{
+  "name": "@bot-gateway/simulator",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Simulador de canales: canal 'sim' firmado, cliente y CLI interactiva.",
+  "license": "Apache-2.0",
+  "author": "danielyatacoblas",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielyatacoblas/bot-gateway",
+    "directory": "packages/simulator/package.json"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "sim": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@bot-gateway/core": "workspace:*",
+    "@bot-gateway/agent": "workspace:*",
+    "@bot-gateway/channel-sim": "workspace:*",
+    "@bot-gateway/server": "workspace:*"
+  }
+}

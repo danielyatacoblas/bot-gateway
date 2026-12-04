@@ -1,0 +1,23 @@
+{
+  "envelope_id": "00000000-0000-0000-0000-000000000001",
+  "type": "events_api",
+  "accepts_response_payload": false,
+  "retry_attempt": 0,
+  "retry_reason": "",
+  "payload": {
+    "team_id": "T000",
+    "api_app_id": "A000",
+    "event": {
+      "type": "message",
+      "channel": "D000",
+      "channel_type": "im",
+      "user": "U000",
+      "text": "Hola desde Socket Mode",
+      "ts": "1800000200.000600",
+      "event_ts": "1800000200.000600"
+    },
+    "type": "event_callback",
+    "event_id": "Ev000000006",
+    "event_time": 1800000200
+  }
+}

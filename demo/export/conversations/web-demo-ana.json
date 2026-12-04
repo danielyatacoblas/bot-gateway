@@ -1,0 +1,285 @@
+{
+  "id": "web-demo-ana",
+  "channel": "web",
+  "title": "Widget web (sesión firmada + SSE)",
+  "source": "synthetic",
+  "note": "Payloads entrantes sintéticos con la forma de cada plataforma, firmados con claves de prueba. Llamadas salientes grabadas con un fetch falso: no se envió nada a ninguna plataforma.",
+  "capabilities": {
+    "maxButtons": 4,
+    "image": true,
+    "audio": false,
+    "location": false,
+    "maxTextLength": 2000
+  },
+  "mode_after": "human",
+  "turns": [
+    {
+      "role": "user",
+      "text": "hola",
+      "webhook": {
+        "headers": {
+          "origin": "https://portafolio.example",
+          "content-type": "application/json",
+          "x-session-id": "2972a1b8-214e-46c2-be2f-c72dd5f90787",
+          "x-session-token": "[firma válida, redactada]"
+        },
+        "body": {
+          "session_id": "2972a1b8-214e-46c2-be2f-c72dd5f90787",
+          "id": "m1",
+          "text": "hola"
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "2972a1b8-214e-46c2-be2f-c72dd5f90787:m1",
+        "channel": "web",
+        "contact_id": "web:2972a1b8-214e-46c2-be2f-c72dd5f90787",
+        "conversation_id": "web:2972a1b8-214e-46c2-be2f-c72dd5f90787",
+        "received_at": "2026-12-04T06:53:58.496Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "hola"
+          }
+        ]
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "(turno 1) Recibí: hola",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "(turno 1) Recibí: hola"
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "(turno 1) Recibí: hola"
+        }
+      ],
+      "outbound": [
+        {
+          "channel_call": "SSE event: reply",
+          "id": "reply:web:2972a1b8-214e-46c2-be2f-c72dd5f90787:m1",
+          "parts": [
+            {
+              "type": "text",
+              "text": "(turno 1) Recibí: hola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "me llamo Ana",
+      "webhook": {
+        "headers": {
+          "origin": "https://portafolio.example",
+          "content-type": "application/json",
+          "x-session-id": "2972a1b8-214e-46c2-be2f-c72dd5f90787",
+          "x-session-token": "[firma válida, redactada]"
+        },
+        "body": {
+          "session_id": "2972a1b8-214e-46c2-be2f-c72dd5f90787",
+          "id": "m2",
+          "text": "me llamo Ana"
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "2972a1b8-214e-46c2-be2f-c72dd5f90787:m2",
+        "channel": "web",
+        "contact_id": "web:2972a1b8-214e-46c2-be2f-c72dd5f90787",
+        "conversation_id": "web:2972a1b8-214e-46c2-be2f-c72dd5f90787",
+        "received_at": "2026-12-04T06:53:58.499Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "me llamo Ana"
+          }
+        ]
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Mucho gusto, Ana. Lo recordaré.",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Mucho gusto, Ana. Lo recordaré."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Mucho gusto, Ana. Lo recordaré."
+        }
+      ],
+      "outbound": [
+        {
+          "channel_call": "SSE event: reply",
+          "id": "reply:web:2972a1b8-214e-46c2-be2f-c72dd5f90787:m2",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Mucho gusto, Ana. Lo recordaré."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "¿cómo me llamo?",
+      "webhook": {
+        "headers": {
+          "origin": "https://portafolio.example",
+          "content-type": "application/json",
+          "x-session-id": "2972a1b8-214e-46c2-be2f-c72dd5f90787",
+          "x-session-token": "[firma válida, redactada]"
+        },
+        "body": {
+          "session_id": "2972a1b8-214e-46c2-be2f-c72dd5f90787",
+          "id": "m3",
+          "text": "¿cómo me llamo?"
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "2972a1b8-214e-46c2-be2f-c72dd5f90787:m3",
+        "channel": "web",
+        "contact_id": "web:2972a1b8-214e-46c2-be2f-c72dd5f90787",
+        "conversation_id": "web:2972a1b8-214e-46c2-be2f-c72dd5f90787",
+        "received_at": "2026-12-04T06:53:58.499Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "¿cómo me llamo?"
+          }
+        ]
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Te llamas Ana.",
+      "generated_by": "fake:fake",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Te llamas Ana."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Te llamas Ana."
+        }
+      ],
+      "outbound": [
+        {
+          "channel_call": "SSE event: reply",
+          "id": "reply:web:2972a1b8-214e-46c2-be2f-c72dd5f90787:m3",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Te llamas Ana."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "text": "quiero hablar con una persona",
+      "webhook": {
+        "headers": {
+          "origin": "https://portafolio.example",
+          "content-type": "application/json",
+          "x-session-id": "2972a1b8-214e-46c2-be2f-c72dd5f90787",
+          "x-session-token": "[firma válida, redactada]"
+        },
+        "body": {
+          "session_id": "2972a1b8-214e-46c2-be2f-c72dd5f90787",
+          "id": "m4",
+          "text": "quiero hablar con una persona"
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "accepted": 1,
+            "duplicates": 0
+          }
+        }
+      },
+      "normalized": {
+        "id": "2972a1b8-214e-46c2-be2f-c72dd5f90787:m4",
+        "channel": "web",
+        "contact_id": "web:2972a1b8-214e-46c2-be2f-c72dd5f90787",
+        "conversation_id": "web:2972a1b8-214e-46c2-be2f-c72dd5f90787",
+        "received_at": "2026-12-04T06:53:58.500Z",
+        "parts": [
+          {
+            "type": "text",
+            "text": "quiero hablar con una persona"
+          }
+        ]
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Te paso con una persona del equipo. Te responderá por este mismo chat.",
+      "generated_by": "system:handoff",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+        }
+      ],
+      "degraded_parts": [
+        {
+          "type": "text",
+          "text": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+        }
+      ],
+      "outbound": [
+        {
+          "channel_call": "SSE event: reply",
+          "id": "reply:web:2972a1b8-214e-46c2-be2f-c72dd5f90787:m4",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Te paso con una persona del equipo. Te responderá por este mismo chat."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

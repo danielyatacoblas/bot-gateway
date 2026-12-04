@@ -1,0 +1,19 @@
+{
+  "team_id": "T000",
+  "api_app_id": "A000",
+  "event": {
+    "type": "message",
+    "channel": "C000",
+    "channel_type": "channel",
+    "user": "U000",
+    "text": "¿Y los sábados?",
+    "ts": "1800000060.000200",
+    "thread_ts": "1800000000.000100",
+    "parent_user_id": "U0BOT",
+    "event_ts": "1800000060.000200",
+    "team": "T000"
+  },
+  "type": "event_callback",
+  "event_id": "Ev000000002",
+  "event_time": 1800000060
+}
