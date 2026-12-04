@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>bot-gateway: widget web</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        margin: 0;
+        padding: 24px;
+        background: #f8fafc;
+        color: #0f172a;
+      }
+      main {
+        display: grid;
+        gap: 24px;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        max-width: 960px;
+        margin: 0 auto;
+      }
+      h1 {
+        max-width: 960px;
+        margin: 0 auto 16px;
+        font-size: 1.4rem;
+      }
+      .tema {
+        --bgc-accent: #0f766e;
+      }
+    </style>
+    <!-- Un solo script, sin build ni dependencias. -->
+    <script type="module" src="../widget/bot-gateway-chat.js"></script>
+  </head>
+  <body>
+    <h1>&lt;bot-gateway-chat&gt; en una página estática</h1>
+    <main>
+      <section>
+        <h2>Modo mock (sin red, sin LLM)</h2>
+        <p>Prueba «hola», «me llamo Ana» y «¿cómo me llamo?».</p>
+        <bot-gateway-chat mode="mock" heading="Demo sin backend"></bot-gateway-chat>
+      </section>
+      <section>
+        <h2>Modo replay (conversación grabada)</h2>
+        <p>Sirve la raíz del repo con un servidor estático para que cargue el JSON.</p>
+        <bot-gateway-chat
+          class="tema"
+          mode="replay"
+          src="../../../fixtures/web/conversation.example.json"
+          heading="Conversación grabada"
+          delay="1200"
+        ></bot-gateway-chat>
+      </section>
+      <!--
+        Modo en vivo (requiere el gateway con WEB_SESSION_SECRET y WEB_ALLOWED_ORIGINS
+        que incluya el origen de esta página):
+        <bot-gateway-chat mode="live" endpoint="http://localhost:3000"></bot-gateway-chat>
+      -->
+    </main>
+  </body>
+</html>
